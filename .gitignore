@@ -1,0 +1,16 @@
+.DS_Store
+.vscode/
+node_modules/
+__pycache__/
+*.log
+
+# Local server scratch
+.cache/
+
+# Personal run notes (RESULT.md templates live in run-*/ — keep those)
+# but any private notes go here:
+*.private.md
+
+# Local Claude/agent settings
+.claude/
+**/.claude/
